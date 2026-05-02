@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Full-stack Team Task Manager"
+git branch -M main
+git remote add origin https://github.com/YOURNAME/team-task-manager.git
+git push -u origin main
